@@ -5,24 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- SEO: Primary -->
-  <title>BillDay: Never Miss a Bill Again | Free Bill Tracker & Reminder App</title>
-  <meta name="description" content="BillDay is the free bill tracker and reminder app for Android. Track household bills, get smart reminders before they're due, and see your spending at a glance. No account required. 100% private." />
+  <title>Bill Day: Bill Reminder App Without Bank Login (Android)</title>
+  <meta name="description" content="Free bill reminder and tracker for Android. Get reminded before household bills are due, without linking your bank or creating an account." />
   <meta name="keywords" content="bill tracker, bill reminder app, payment tracker, utility bill reminder, bill organizer, bill calendar, household bills, direct debit tracker, insurance renewal reminder, never miss a bill, bill management app, free bill tracker, utility tracker, bill planner" />
-  <meta name="author" content="Wellfield Apps" />
+  <meta name="author" content="Rio Digital Studios" />
   <link rel="canonical" href="https://riodigitalstudios.github.io/billday/" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="BillDay: Never Miss a Bill Again" />
-  <meta property="og:description" content="The free, private bill tracker and reminder app for Android. Track every household bill, get reminded before they're due, and never miss a payment." />
+  <meta property="og:title" content="Bill Day: bill reminders without linking your bank" />
+  <meta property="og:description" content="Free bill reminder and tracker for Android. No bank login, no account. Your bills are stored on your phone, not on our servers." />
   <meta property="og:image" content="https://riodigitalstudios.github.io/billday/feature_graphic.png" />
   <meta property="og:url" content="https://riodigitalstudios.github.io/billday/" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="BillDay" />
+  <meta property="og:site_name" content="Bill Day" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="BillDay: Never Miss a Bill Again" />
-  <meta name="twitter:description" content="Free bill tracker & reminder app. No account needed. 100% private." />
+  <meta name="twitter:title" content="Bill Day: bill reminders without linking your bank" />
+  <meta name="twitter:description" content="Free bill reminder and tracker for Android. No bank login, no account." />
   <meta name="twitter:image" content="https://riodigitalstudios.github.io/billday/feature_graphic.png" />
 
   <!-- Structured Data -->
@@ -30,10 +30,10 @@
   {
     "@context": "https://schema.org",
     "@type": "MobileApplication",
-    "name": "BillDay",
+    "name": "Bill Day",
     "operatingSystem": "Android",
     "applicationCategory": "FinanceApplication",
-    "description": "Free bill tracker and reminder app. Track household bills, utilities, insurance and subscriptions. Get smart reminders, see your spending, catch renewals. No account required, 100% private.",
+    "description": "Free bill tracker and reminder app. Track household bills, utilities, insurance and subscriptions. Get reminders, see your spending, catch renewals. No bank login and no account.",
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -42,7 +42,7 @@
     "installUrl": "https://play.google.com/store/apps/details?id=com.wellfield.billday",
     "author": {
       "@type": "Organization",
-      "name": "Wellfield Apps"
+      "name": "Rio Digital Studios"
     }
   }
   </script>
@@ -360,7 +360,7 @@
     .ss-card:hover {
       transform: translateY(-4px); box-shadow: var(--shadow-md);
     }
-    .ss-card img { display: block; width: 100%; height: auto; }
+    .ss-card img { display: block; width: 100%; height: auto; aspect-ratio: 9 / 17; object-fit: cover; object-position: top; }
     .ss-caption {
       padding: 12px 16px; text-align: center;
       font-size: 13px; font-weight: 600; color: var(--gray-600);
@@ -396,6 +396,7 @@
     }
     .country-card img {
       display: block; width: 100%; height: auto;
+      aspect-ratio: 9 / 13; object-fit: cover; object-position: top;
     }
     .country-label {
       padding: 14px 16px; text-align: center;
@@ -542,7 +543,6 @@
       .screenshots-scroll { grid-template-columns: repeat(3, 1fr); }
       .countries-grid { grid-template-columns: 1fr; max-width: 300px; margin: 0 auto; }
       .privacy-inner { grid-template-columns: 1fr; }
-      .privacy-visual { order: -1; }
       .footer-inner { flex-direction: column; text-align: center; }
     }
     @media (max-width: 600px) {
@@ -557,15 +557,15 @@
   <nav class="nav" id="nav">
     <div class="nav-inner">
       <a href="#" class="nav-brand">
-        <img src="icon.png" alt="BillDay app icon" class="nav-logo" width="36" height="36" />
-        <span class="nav-name">Bill<em>Day</em></span>
+        <img src="icon.png" alt="Bill Day app icon" class="nav-logo" width="36" height="36" />
+        <span class="nav-name">Bill <em>Day</em></span>
       </a>
       <div class="nav-links">
         <a href="#features">Features</a>
         <a href="#how-it-works">How It Works</a>
         <a href="#see-it">Screenshots</a>
         <a href="#privacy">Privacy</a>
-        <a href="https://play.google.com/store/apps/details?id=com.wellfield.billday" class="nav-cta" target="_blank" rel="noopener">
+        <a href="https://play.google.com/store/apps/details?id=com.wellfield.billday&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dnav" class="nav-cta" target="_blank" rel="noopener">
           Get the App
         </a>
       </div>
@@ -584,41 +584,41 @@
           Free on Android
         </div>
 
-        <h1 class="fade-up">Know what's due.<br/><em>Before it's overdue.</em></h1>
+        <h1 class="fade-up">Bill reminders<br/><em>without linking your bank.</em></h1>
 
         <p class="hero-sub fade-up">
-          BillDay tracks every household bill, from electricity and broadband to insurance and mortgage, and reminds you before each one is due. See your monthly spend at a glance, never miss a payment, and keep your finances on track.
+          Bill Day keeps track of your household bills, from electricity and broadband to insurance and mortgage, and reminds you before each one is due. You add the bills yourself, so there's no bank login and no account to create.
         </p>
 
         <div class="hero-cta-row fade-up">
-          <a href="https://play.google.com/store/apps/details?id=com.wellfield.billday" class="play-badge" target="_blank" rel="noopener">
-            <img src="google-play-badge.svg" alt="Get BillDay on Google Play" height="48" />
+          <a href="https://play.google.com/store/apps/details?id=com.wellfield.billday&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dhero" class="play-badge" target="_blank" rel="noopener">
+            <img src="google-play-badge.svg" alt="Get Bill Day on Google Play" height="48" />
           </a>
           <span class="hero-trust">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            No account needed · 100% private
+            No bank login · No account
           </span>
         </div>
       </div>
 
       <div class="hero-visual fade-up">
         <div class="hero-phone">
-          <img src="screenshots/home_overdue.png" alt="BillDay home screen showing upcoming bills, monthly spending total, and an overdue bill alert with Mark as Paid button" width="900" height="1585" />
+          <img src="screenshots/home.png" alt="Bill Day home screen showing the next bill due and the bills coming up" />
         </div>
 
         <div class="hero-float hero-float-1">
           <div class="hf-icon hf-icon-amber">🔔</div>
           <div class="hf-text">
-            <strong>Electricity due in 3 days</strong>
-            <span>€142.00 · Monthly</span>
+            <strong>Electricity due in 5 days</strong>
+            <span>€127.00 · Monthly</span>
           </div>
         </div>
 
         <div class="hero-float hero-float-2" style="animation-delay: -3s;">
           <div class="hf-icon hf-icon-green">✓</div>
           <div class="hf-text">
-            <strong>Broadband paid</strong>
-            <span>€59.00 · Confirmed</span>
+            <strong>Mortgage paid</strong>
+            <span>€1,420.00 · Confirmed</span>
           </div>
         </div>
       </div>
@@ -628,41 +628,41 @@
   <!-- ─── VALUE PROPS ─── -->
   <section class="values" id="features">
     <div class="values-header">
-      <div class="section-label fade-up">Why BillDay</div>
+      <div class="section-label fade-up">Why Bill Day</div>
       <h2 class="section-heading fade-up">Stop juggling bills.<br/>Start staying ahead.</h2>
-      <p class="section-sub fade-up">Most people manage bills with memory, spreadsheets, or messy banking apps. BillDay gives you one clear view of everything that's due, and makes sure nothing slips through.</p>
+      <p class="section-sub fade-up">Memory and spreadsheets only get you so far. Bill Day gives you one clear view of what's due, and reminds you in time to pay it.</p>
     </div>
 
     <div class="values-grid">
       <div class="value-card fade-up">
         <div class="vc-icon vc-icon-blue">🔔</div>
-        <h3>Never miss a due date</h3>
-        <p>Get reminded days before each bill is due. BillDay sends smart notifications so you can pay on time, every time. No more late fees or surprise charges.</p>
+        <h3>Know before it's due</h3>
+        <p>Get a reminder days before each bill is due, and a follow-up if one goes overdue.</p>
       </div>
       <div class="value-card fade-up">
         <div class="vc-icon vc-icon-green">📊</div>
         <h3>See where your money goes</h3>
-        <p>Your monthly total, category breakdowns, and spending trends, all in one place. Know exactly how much your household costs and spot changes before they become problems.</p>
+        <p>Your monthly total, category breakdowns, and spending trends, all in one place. See what your household costs each month and which bills have gone up.</p>
       </div>
       <div class="value-card fade-up">
         <div class="vc-icon vc-icon-amber">🔄</div>
         <h3>Catch renewals before they roll</h3>
-        <p>Insurance, broadband, energy: contracts that auto-renew often cost more. BillDay flags upcoming renewals so you can compare and switch at the right moment.</p>
+        <p>Insurance, broadband, energy: contracts that auto-renew often cost more. Bill Day flags upcoming renewals so you can compare and switch at the right moment.</p>
       </div>
       <div class="value-card fade-up">
         <div class="vc-icon vc-icon-green">✅</div>
         <h3>Confirm direct debits went through</h3>
-        <p>Scheduled doesn't always mean paid. BillDay prompts you to confirm each direct debit so you always know what actually left your account.</p>
+        <p>Scheduled doesn't always mean paid. Bill Day prompts you to confirm each direct debit so you have your own record of what was paid.</p>
       </div>
       <div class="value-card fade-up">
         <div class="vc-icon vc-icon-blue">📅</div>
-        <h3>Your bills on a calendar</h3>
-        <p>See the full month ahead at a glance. Know which week is heavy, plan around paydays, and avoid the stress of bills catching you off guard.</p>
+        <h3>Plan around payday</h3>
+        <p>Set your payday to see what's due before the next one, with a reminder on the day. No payday set? A Sunday summary shows the week ahead.</p>
       </div>
       <div class="value-card fade-up">
         <div class="vc-icon vc-icon-amber">📖</div>
         <h3>Bill Guide for your country</h3>
-        <p>Helpful context for each bill type: what to expect, how switching works, and where to compare prices. Tailored content for your market.</p>
+        <p>Helpful context for each bill type: what to expect, how switching works, and where to compare prices. Written for your country.</p>
       </div>
     </div>
   </section>
@@ -671,8 +671,8 @@
   <section class="how" id="how-it-works">
     <div class="how-header">
       <div class="section-label fade-up">How It Works</div>
-      <h2 class="section-heading fade-up">Set it up once.<br/>Stay ahead forever.</h2>
-      <p class="section-sub fade-up">BillDay takes two minutes to set up and saves you hours of mental overhead every month.</p>
+      <h2 class="section-heading fade-up">Set it up once.<br/>Let it remind you.</h2>
+      <p class="section-sub fade-up">Pick your bills, add the due dates, and Bill Day takes it from there.</p>
     </div>
 
     <div class="steps">
@@ -687,21 +687,21 @@
         <div class="step-num">2</div>
         <div class="step-content">
           <h3>Get reminded at the right time</h3>
-          <p>BillDay sends a notification before each bill is due, and you choose how many days in advance. No more calendar juggling or relying on memory.</p>
+          <p>Bill Day sends a notification before each bill is due, and you choose how many days in advance. No more calendar juggling or relying on memory.</p>
         </div>
       </div>
       <div class="step fade-up">
         <div class="step-num">3</div>
         <div class="step-content">
           <h3>Mark as paid, move on</h3>
-          <p>Tap to confirm each payment. BillDay builds your payment history automatically and shows your running monthly and annual totals.</p>
+          <p>Tap to confirm each payment. Bill Day builds your payment history automatically and shows your running monthly and annual totals.</p>
         </div>
       </div>
       <div class="step fade-up">
         <div class="step-num">4</div>
         <div class="step-content">
           <h3>Spot savings at renewal time</h3>
-          <p>When a contract is up for renewal, BillDay flags it. Compare prices and switch providers, right when it matters most.</p>
+          <p>When a contract is up for renewal, Bill Day flags it. Compare prices and switch providers, right when it matters most.</p>
         </div>
       </div>
     </div>
@@ -716,24 +716,24 @@
 
     <div class="screenshots-scroll">
       <div class="ss-card fade-up">
-        <img src="screenshots/home_overdue.png" alt="BillDay home screen with overdue bill alert, monthly spending summary, and upcoming bills list" width="900" height="1585" loading="lazy" />
-        <div class="ss-caption">Home Screen</div>
+        <img src="screenshots/home.png" alt="Bill Day home screen showing the next bill due and the bills coming up" loading="lazy" />
+        <div class="ss-caption">Next bill due</div>
       </div>
       <div class="ss-card fade-up">
-        <img src="screenshots/insights.png" alt="BillDay spending insights showing category breakdown with percentages and recent cost changes" width="900" height="1925" loading="lazy" />
-        <div class="ss-caption">Spending Insights</div>
+        <img src="screenshots/payday.png" alt="Bill Day home screen showing what is due before the next payday" loading="lazy" />
+        <div class="ss-caption">Before payday</div>
       </div>
       <div class="ss-card fade-up">
-        <img src="screenshots/calendar.png" alt="BillDay calendar view showing bills marked on their due dates throughout the month with colour-coded categories" width="900" height="1585" loading="lazy" />
-        <div class="ss-caption">Calendar View</div>
+        <img src="screenshots/insights.png" alt="Bill Day insights showing which bills have gone up and what renews next" loading="lazy" style="object-fit: contain; background: #F9F9FF;" />
+        <div class="ss-caption">What has gone up</div>
       </div>
       <div class="ss-card fade-up">
-        <img src="screenshots/bill_list.png" alt="BillDay bill list in dark mode showing bills organised by category including energy, entertainment, and health" width="900" height="1585" loading="lazy" />
-        <div class="ss-caption">My Bills</div>
+        <img src="screenshots/calendar.png" alt="Bill Day calendar showing the bills due each day of the month" loading="lazy" />
+        <div class="ss-caption">Month at a glance</div>
       </div>
       <div class="ss-card fade-up">
-        <img src="screenshots/dark_home.png" alt="BillDay dark mode home screen showing upcoming bills with due dates and payment amounts" width="900" height="1585" loading="lazy" />
-        <div class="ss-caption">Dark Mode</div>
+        <img src="screenshots/home_dark.png" alt="Bill Day home screen in dark mode" loading="lazy" />
+        <div class="ss-caption">Dark mode</div>
       </div>
     </div>
   </section>
@@ -744,12 +744,12 @@
       <div class="countries-header">
         <div class="section-label fade-up">Built for Your Country</div>
         <h2 class="section-heading fade-up">Quick setup with local bill templates.</h2>
-        <p class="section-sub fade-up">BillDay knows the common bills in your country. Select your location and get pre-filled templates (electricity, gas, insurance, council tax, broadband and more) ready to add in one tap.</p>
+        <p class="section-sub fade-up">Bill Day knows the common bills in your country. Select your location and get pre-filled templates (electricity, gas, insurance, council tax, broadband and more) ready to add in one tap.</p>
       </div>
 
       <div class="countries-grid">
         <div class="country-card fade-up">
-          <img src="screenshots/quick_setup_uk.png" alt="BillDay quick setup showing common UK bills including electricity, gas, council tax, broadband, and TV licence" width="900" height="1585" loading="lazy" />
+          <img src="screenshots/setup_uk.png" alt="Bill Day setup showing common UK bills to choose from" loading="lazy" />
           <div class="country-label">
             <span class="cl-flag">🇬🇧</span>
             <span class="cl-name">United Kingdom</span>
@@ -757,7 +757,7 @@
           </div>
         </div>
         <div class="country-card fade-up">
-          <img src="screenshots/quick_setup_us.png" alt="BillDay quick setup showing common US bills including electricity, water and sewer, property tax, and health insurance" width="900" height="1585" loading="lazy" />
+          <img src="screenshots/setup_us.png" alt="Bill Day setup showing common US bills to choose from" loading="lazy" />
           <div class="country-label">
             <span class="cl-flag">🇺🇸</span>
             <span class="cl-name">United States</span>
@@ -765,17 +765,17 @@
           </div>
         </div>
         <div class="country-card fade-up">
-          <img src="screenshots/quick_setup_au.png" alt="BillDay quick setup showing common Australian bills including quarterly electricity, gas, water, and council rates" width="900" height="1585" loading="lazy" />
+          <img src="screenshots/setup_ie.png" alt="Bill Day setup showing common Irish bills to choose from" loading="lazy" />
           <div class="country-label">
-            <span class="cl-flag">🇦🇺</span>
-            <span class="cl-name">Australia</span>
-            <span class="cl-sub">Quarterly billing, NBN &amp; more</span>
+            <span class="cl-flag">🇮🇪</span>
+            <span class="cl-name">Ireland</span>
+            <span class="cl-sub">Waste collection, health insurance &amp; more</span>
           </div>
         </div>
       </div>
 
       <p class="countries-more fade-up">
-        Available worldwide. Countries including <strong>Ireland, United Kingdom, Australia, United States, Germany, France, Spain, Italy, Netherlands, Sweden, Norway, Poland</strong> and Turkey also get local bill templates, currency defaults, bank holiday calendars, and comparison guides.
+        Available worldwide in 11 languages, with bill guides for 20 countries including <strong>Ireland, the United Kingdom, the United States, Canada, Australia, New Zealand, Germany, France, Spain, Italy, the Netherlands, Poland, Sweden and Norway</strong>.
       </p>
     </div>
   </section>
@@ -787,7 +787,7 @@
         <div class="section-label fade-up">Built for Privacy</div>
         <h2 class="section-heading fade-up">Your bills are<br/>your business.</h2>
         <p class="section-sub fade-up">
-          BillDay doesn't ask for an account, doesn't connect to your bank, and doesn't upload your data anywhere. Everything stays on your device.
+          Bill Day never asks for your bank login or an account. The bills you add are stored on your phone, not on our servers.
         </p>
 
         <div class="privacy-points">
@@ -801,15 +801,15 @@
           <div class="pp-item fade-up">
             <div class="pp-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></div>
             <div>
-              <h4>Data stays on your phone</h4>
-              <p>All your bill data is stored locally. No cloud sync, no servers, no third-party access.</p>
+              <h4>Your bills are stored on your phone</h4>
+              <p>Names, amounts and due dates are kept on your device, not on our servers.</p>
             </div>
           </div>
           <div class="pp-item fade-up">
             <div class="pp-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></div>
             <div>
               <h4>No bank connection</h4>
-              <p>BillDay is a simple tracker, not a banking app. You're always in control of your information.</p>
+              <p>Bill Day can't see your accounts or make payments. You add each bill yourself.</p>
             </div>
           </div>
           <div class="pp-item fade-up">
@@ -824,14 +824,13 @@
 
       <div class="privacy-visual fade-up">
         <div class="privacy-card">
-          <div class="pc-shield">🛡️</div>
-          <div class="pc-title">100% Local-First</div>
-          <div class="pc-desc">Your financial data never leaves your device. That's not a feature, it's the foundation.</div>
+          <div class="pc-shield">📱</div>
+          <div class="pc-title">How it stays free</div>
+          <div class="pc-desc">Bill Day shows ads. The ads, usage statistics and crash reports use some device data, which the privacy policy explains. You can turn off usage statistics and crash reports in Settings.</div>
           <div class="pc-badges">
-            <span class="pc-badge">No Cloud</span>
-            <span class="pc-badge">No Login</span>
-            <span class="pc-badge">No Tracking</span>
-            <span class="pc-badge">GDPR Friendly</span>
+            <span class="pc-badge">No Bank Login</span>
+            <span class="pc-badge">No Account</span>
+            <span class="pc-badge">No Subscription</span>
           </div>
         </div>
       </div>
@@ -842,11 +841,11 @@
   <section class="cta-section">
     <div class="cta-inner">
       <h2 class="fade-up">Stay ahead of your bills.</h2>
-      <p class="fade-up">Download BillDay for free and take control of your household spending. Set up in two minutes, stay organised all year.</p>
-      <a href="https://play.google.com/store/apps/details?id=com.wellfield.billday" class="cta-play fade-up" target="_blank" rel="noopener">
-        <img src="google-play-badge.svg" alt="Get BillDay on Google Play" height="52" />
+      <p class="fade-up">Download Bill Day for free and take control of your household spending. Add your first bills in a few minutes.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.wellfield.billday&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dbottom" class="cta-play fade-up" target="_blank" rel="noopener">
+        <img src="google-play-badge.svg" alt="Get Bill Day on Google Play" height="52" />
       </a>
-      <div class="cta-note fade-up">Free · No account required · Android</div>
+      <div class="cta-note fade-up">Free with ads · No bank login · Android</div>
     </div>
   </section>
 
@@ -854,11 +853,11 @@
   <footer class="footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <img src="icon.png" alt="BillDay" width="28" height="28" />
-        <span>BillDay</span>
+        <img src="icon.png" alt="Bill Day" width="28" height="28" />
+        <span>Bill Day</span>
       </div>
       <div class="footer-links">
-        <a href="https://play.google.com/store/apps/details?id=com.wellfield.billday" target="_blank" rel="noopener">Google Play</a>
+        <a href="https://play.google.com/store/apps/details?id=com.wellfield.billday&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dfooter" target="_blank" rel="noopener">Google Play</a>
         <a href="https://sites.google.com/view/billday-privacypolicy/home" target="_blank" rel="noopener">Privacy Policy</a>
         <a href="mailto:riodigital827@gmail.com">Contact</a>
       </div>
